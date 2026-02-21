@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación Proyecto</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-square"></i> WebP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#our-project">
+                            <i class="bi bi-folder"></i> Proyecto
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#examples">
+                            <i class="bi bi-images"></i> Ejemplos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#functionalities">
+                            <i class="bi bi-list-check"></i> Funcionalidades
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#architecture">
+                            <i class="bi bi-diagram-3"></i> Arquitectura
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#questions">
+                            <i class="bi bi-question-circle"></i> Preguntas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#answers">
+                            <i class="bi bi-lightbulb"></i> Respuestas
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-4">Sistema de Gestión de Inventario Inteligente</h1>
+                    <p class="lead text-muted mb-4">
+                        MVP de aplicación web para la gestión eficiente de inventario en micronegocios
+                    </p>
+                    <a href="#our-project" class="btn btn-primary btn-lg">
+                        Comenzar <i class="bi bi-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nuestro Proyecto -->
+    <section id="our-project" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-star-fill"></i> MVP - Producto Mínimo Viable
+                    </span>
+                    <h2 class="section-title">Nuestro Proyecto</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card custom-card">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <div class="icon-box mx-auto">
+                                    <i class="bi bi-box-seam"></i>
+                                </div>
+                            </div>
+                            <h4 class="text-center mb-4 fw-bold">Descripción del Proyecto</h4>
+                            <p class="mb-4">
+                                El presente proyecto plantea el desarrollo de un <strong>Producto Mínimo Viable (MVP)</strong> de una 
+                                aplicación web orientada a la gestión de inventario en micronegocios, especialmente 
+                                tiendas de barrio que manejan su control de productos de manera manual o informal. La 
+                                propuesta surge de la necesidad de reducir pérdidas económicas ocasionadas por el 
+                                desabastecimiento de productos de alta demanda o por el exceso de inventario que termina 
+                                generando vencimientos o baja rotación.
+                            </p>
+                            <p class="mb-4">
+                                El sistema permitirá al tendero registrar sus productos incluyendo información básica como 
+                                nombre, categoría, precios, cantidad disponible y stock mínimo. A partir de este registro, el 
+                                usuario podrá gestionar las ventas diarias, las cuales descontarán automáticamente las 
+                                unidades vendidas del inventario, manteniendo así un control actualizado del stock en 
+                                tiempo real.
+                            </p>
+                            <hr class="my-4">
+                            <h5 class="mb-3 fw-bold">Problemas que Resuelve</h5>
+                            <div class="row text-start g-3 mb-4">
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-x-circle text-danger me-3" style="font-size: 1.5rem;"></i>
+                                        <div>
+                                            <strong>Pérdidas por falta de producto</strong>
+                                            <p class="text-muted small mb-0">Cuando el tendero no detecta a tiempo que un artículo se agotará</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-x-circle text-danger me-3" style="font-size: 1.5rem;"></i>
+                                        <div>
+                                            <strong>Pérdidas por exceso de inventario</strong>
+                                            <p class="text-muted small mb-0">Productos acumulados que se vencen, se dañan o no se mueven</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-x-circle text-danger me-3" style="font-size: 1.5rem;"></i>
+                                        <div>
+                                            <strong>Decisiones sin datos</strong>
+                                            <p class="text-muted small mb-0">El tendero compra "a ojo" sin saber qué rota más y qué rota menos</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-x-circle text-danger me-3" style="font-size: 1.5rem;"></i>
+                                        <div>
+                                            <strong>Falta de alertas</strong>
+                                            <p class="text-muted small mb-0">No hay notificaciones claras sobre stock crítico y reposición</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <hr class="my-4">
+                            <div class="row text-center g-4">
+                                <div class="col-md-4">
+                                    <i class="bi bi-graph-up feature-icon"></i>
+                                    <h5 class="mt-3 fw-bold">Análisis Inteligente</h5>
+                                    <p class="text-muted">Recomendaciones basadas en datos de ventas</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <i class="bi bi-bell feature-icon"></i>
+                                    <h5 class="mt-3 fw-bold">Alertas Automáticas</h5>
+                                    <p class="text-muted">Notificaciones de stock bajo y reposición</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <i class="bi bi-clock-history feature-icon"></i>
+                                    <h5 class="mt-3 fw-bold">Tiempo Real</h5>
+                                    <p class="text-muted">Control actualizado del inventario</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Ejemplos -->
+    <section id="examples" class="section-padding bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-images"></i> Galería Visual
+                    </span>
+                    <h2 class="section-title">Ejemplos del Sistema</h2>
+                    <p class="lead text-muted">Capturas de pantalla y mockups de la aplicación</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Imagen 1 - Puedes agregar tus imágenes aquí -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card example-card h-100">
+                        <div class="example-image-placeholder">
+                            <img src="/ProyectoIngWeb/img/1.jpeg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h6 class="fw-bold">Panel Principal</h6>
+                            <p class="text-muted small mb-0">Vista general del inventario con métricas clave</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card example-card h-100">
+                        <div class="example-image-placeholder">
+                            <img src="/ProyectoIngWeb/img/2.jpeg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h6 class="fw-bold">Administración</h6>
+                            <p class="text-muted small mb-0">Interfaz para agregar y editar productos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card example-card h-100">
+                        <div class="example-image-placeholder">
+                            <img src="/ProyectoIngWeb/img/3.jpeg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h6 class="fw-bold">Sistema de Alertas</h6>
+                            <p class="text-muted small mb-0">Notificaciones de stock bajo y recomendaciones</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 4 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card example-card h-100">
+                        <div class="example-image-placeholder">
+                            <img src="/ProyectoIngWeb/img/4.jpeg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h6 class="fw-bold">Módulo de Ventas</h6>
+                            <p class="text-muted small mb-0">Registro rápido de ventas con descuento automático</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 5 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card example-card h-100">
+                        <div class="example-image-placeholder">
+                            <img src="/ProyectoIngWeb/img/5.jpeg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h6 class="fw-bold">Productos Más Vendidos</h6>
+                            <p class="text-muted small mb-0">Ranking y estadísticas de rotación de productos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Funcionalidades -->
+    <section id="functionalities" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-list-check"></i> Funcionalidades del MVP
+                    </span>
+                    <h2 class="section-title">Funcionalidades Principales</h2>
+                    <p class="lead text-muted">Características clave del sistema de inventario</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="question-item">
+                        <span class="question-number">1</span>
+                        <div>
+                            <h5>Gestión de Productos</h5>
+                            <p class="text-muted mb-0">Registrar, editar y eliminar productos con información de stock mínimo, precios y categorías</p>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">2</span>
+                        <div>
+                            <h5>Registro de Ventas</h5>
+                            <p class="text-muted mb-0">Registrar ventas que descuentan automáticamente del inventario y generan historial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">3</span>
+                        <div>
+                            <h5>Alertas Inteligentes</h5>
+                            <p class="text-muted mb-0">Notificaciones automáticas cuando el stock está bajo, próximo a agotarse o con baja rotación</p>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">4</span>
+                        <div>
+                            <h5>Recomendación de Cantidades Óptimas</h5>
+                            <p class="text-muted mb-0">Sugerencias basadas en historial de ventas para evitar quiebres de stock o sobreinventario</p>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <span class="question-number">5</span>
+                        <div>
+                            <h5>Productos Más Vendidos</h5>
+                            <p class="text-muted mb-0">Ranking y análisis de los productos con mayor y menor rotación por períodos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Arquitectura -->
+    <section id="architecture" class="section-padding bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-diagram-3-fill"></i> Arquitectura Técnica
+                    </span>
+                    <h2 class="section-title">Componentes del Sistema</h2>
+                    <p class="lead text-muted">Estructura tecnológica del MVP</p>
+                </div>
+            </div>
+            
+            <div class="row g-4 mb-5">
+                <!-- Card Frontend -->
+                <div class="col-lg-4">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-palette"></i> Frontend
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="bi bi-check-circle-fill text-success"></i> HTML5</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> CSS3</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> JavaScript</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> Bootstrap</li>
+                            </ul>
+                            <p class="text-muted small mt-3 mb-0">Interfaz de usuario intuitiva y responsive para la gestión del inventario</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Backend -->
+                <div class="col-lg-4">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-server"></i> Backend
+                        </div>
+                        <div class="card-body">
+                            <p class="mb-3"><strong>Opciones tecnológicas:</strong></p>
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> Node.js + Express</li>
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> Python + Flask</li>
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> PHP</li>
+                            </ul>
+                            <p class="text-muted small mt-3 mb-0">Lógica de negocio, procesamiento de datos y análisis de ventas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Base de Datos -->
+                <div class="col-lg-4">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-database"></i> Base de Datos
+                        </div>
+                        <div class="card-body">
+                            <p class="mb-3"><strong>Opciones de almacenamiento:</strong></p>
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> MySQL</li>
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> PostgreSQL</li>
+                                <li><i class="bi bi-arrow-right-circle text-primary"></i> SQLite</li>
+                            </ul>
+                            <p class="text-muted small mt-3 mb-0">Almacenamiento de productos, ventas e historial del inventario</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estructura de Base de Datos -->
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card answer-card">
+                        <div class="card-header">
+                            <i class="bi bi-table"></i> Estructura de Base de Datos
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <h6 class="fw-bold mb-3">Tabla: productos</h6>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-key-fill text-warning"></i> <strong>id</strong> - Identificador único</li>
+                                        <li><i class="bi bi-dot"></i> nombre - Nombre del producto</li>
+                                        <li><i class="bi bi-dot"></i> categoria - Categoría del producto</li>
+                                        <li><i class="bi bi-dot"></i> precio_compra - Precio de adquisición</li>
+                                        <li><i class="bi bi-dot"></i> precio_venta - Precio de venta</li>
+                                        <li><i class="bi bi-dot"></i> stock_actual - Cantidad disponible</li>
+                                        <li><i class="bi bi-dot"></i> stock_minimo - Nivel mínimo de alerta</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <h6 class="fw-bold mb-3">Tabla: ventas</h6>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-key-fill text-warning"></i> <strong>id</strong> - Identificador único</li>
+                                        <li><i class="bi bi-link-45deg text-info"></i> <strong>producto_id</strong> - Referencia al producto</li>
+                                        <li><i class="bi bi-dot"></i> cantidad - Unidades vendidas</li>
+                                        <li><i class="bi bi-dot"></i> fecha - Fecha de la venta</li>
+                                    </ul>
+                                    <div class="alert alert-info mt-3 mb-0" role="alert">
+                                        <i class="bi bi-info-circle"></i> <strong>Lógica IA Básica:</strong> Promedio diario de ventas × 7 días = stock recomendado
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Preguntas Orientadoras -->
+    <section id="questions" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-question-circle-fill"></i> Guía de Estudio
+                    </span>
+                    <h2 class="section-title">Preguntas Orientadoras</h2>
+                    <p class="lead text-muted">Reflexiones clave sobre el desarrollo web moderno</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="question-item">
+                        <span class="question-number">1</span>
+                        <div>
+                            <h5>¿Cuáles son los componentes esenciales de una aplicación web moderna y cómo se comunican?</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">2</span>
+                        <div>
+                            <h5>¿Por qué es necesaria la separación de responsabilidades entre cliente y servidor?</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">3</span>
+                        <div>
+                            <h5>¿Cómo facilita HTML5 la creación de contenido web estructurado y accesible?</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="question-item">
+                        <span class="question-number">4</span>
+                        <div>
+                            <h5>¿Qué ventajas aporta el uso de etiquetas semánticas frente a las tradicionales (como div)?</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Respuestas -->
+    <section id="answers" class="section-padding bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <span class="badge bg-primary mb-3 px-3 py-2">
+                        <i class="bi bi-lightbulb-fill"></i> Conocimiento
+                    </span>
+                    <h2 class="section-title">Respuestas</h2>
+                    <p class="lead text-muted">Comprende los conceptos fundamentales</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-6">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-diagram-3"></i> Componentes de una Aplicación Web
+                        </div>
+                        <div class="card-body">
+                            <p>
+                                Una aplicación web moderna está compuesta por el <strong>cliente (frontend)</strong>, 
+                                el <strong>servidor (backend)</strong> y la <strong>base de datos</strong>. El cliente es la 
+                                parte visual con la que interactúa el usuario mediante HTML, CSS y JavaScript.
+                            </p>
+                            <p class="mb-0">
+                                El servidor procesa las solicitudes, aplica la lógica del sistema y gestiona los
+                                datos almacenados en la base de datos. Estos componentes se comunican a través del modelo
+                                cliente-servidor, donde el navegador envía solicitudes al servidor y recibe respuestas que se
+                                muestran dinámicamente en pantalla.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-6">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-server"></i> Separación entre Cliente y Servidor
+                        </div>
+                        <div class="card-body">
+                            <p>
+                                La separación de responsabilidades permite que el <strong>cliente</strong> se encargue de la 
+                                presentación y la interacción, mientras que el <strong>servidor</strong> gestione la lógica 
+                                y la seguridad.
+                            </p>
+                            <p class="mb-0">
+                                Esto mejora la organización del sistema, facilita el mantenimiento y aumenta la
+                                seguridad de la aplicación.
+                            </p>
+                            <div class="mt-3">
+                                <span class="badge bg-success me-2"><i class="bi bi-check2"></i> Organización</span>
+                                <span class="badge bg-info me-2"><i class="bi bi-check2"></i> Mantenimiento</span>
+                                <span class="badge bg-warning text-dark"><i class="bi bi-check2"></i> Seguridad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-6">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-code-slash"></i> HTML5 y la Estructura del Contenido
+                        </div>
+                        <div class="card-body">
+                            <p>
+                                HTML5 facilita la creación de páginas web estructuradas mediante <strong>etiquetas semánticas</strong> 
+                                que organizan el contenido de forma clara.
+                            </p>
+                            <p class="mb-0">
+                                Esto mejora la accesibilidad, la comprensión del código y el posicionamiento en buscadores.
+                            </p>
+                            <div class="alert alert-info mt-3 mb-0" role="alert">
+                                <i class="bi bi-info-circle"></i> <strong>Beneficio clave:</strong> Mejor SEO y accesibilidad
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-6">
+                    <div class="card answer-card h-100">
+                        <div class="card-header">
+                            <i class="bi bi-tags"></i> Ventajas de las Etiquetas Semánticas
+                        </div>
+                        <div class="card-body">
+                            <p>
+                                A diferencia de los contenedores genéricos, las etiquetas semánticas describen la 
+                                <strong>función de cada sección</strong> del contenido.
+                            </p>
+                            <p class="mb-0">
+                                Esto hace que el código sea más claro, profesional y accesible,
+                                alineándose con las buenas prácticas del desarrollo web moderno.
+                            </p>
+                            <ul class="list-unstyled mt-3 mb-0">
+                                <li><i class="bi bi-check-circle-fill text-success"></i> Código más legible</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> Mayor profesionalismo</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> Mejor accesibilidad</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-code-square"></i> WebP</h5>
+                    <p class="text-muted small mb-0">Documentación de Proyecto Web</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 small text-muted">
+                        © 2026 Todos los derechos reservados
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const targetPosition = target.offsetTop - navbarHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Active section highlighting
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const navbarHeight = document.querySelector('.navbar').offsetHeight;
+            
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - navbarHeight - 100;
+                const sectionHeight = section.clientHeight;
+                
+                if (window.pageYOffset >= sectionTop && window.pageYOffset < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
